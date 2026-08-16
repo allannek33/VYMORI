@@ -1,0 +1,10 @@
+{
+  "name":"VYMORI",
+  "short_name":"VYMORI",
+  "start_url":"./",
+  "display":"standalone",
+  "background_color":"#fffafd",
+  "theme_color":"#fff7fb",
+  "description":"VYMORI — social platform PWA prototype",
+  "icons":[{"src":"icons/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
